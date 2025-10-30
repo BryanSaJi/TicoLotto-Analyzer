@@ -1,0 +1,1 @@
+# TicoLotto-Analyzer
